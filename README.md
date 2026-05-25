@@ -1,4 +1,4 @@
-# Análisis de Precios de Viviendas 🏠
+# Análisis de Precios de Viviendas 
 
 Análisis exploratorio completo sobre un dataset de 545 viviendas para identificar 
 qué factores influyen más en el precio. El proyecto incluye limpieza de datos, 
